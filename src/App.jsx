@@ -6,8 +6,8 @@ class App extends Component {
     this.state={data:{
       name: "Roohi",
       role: "student",
-      bio:" I am a student learning AI&ML in KL university.I joined the university in 2025.I will graduate in 2029",
-      status:[{label:"posts",value:"84"},
+      bio:"I am a computer science student learning web development.",
+      status:[{label:"Posts",value:"84"},
         {label:"Followers",value:"2.5k"},
         {label:"Following",value:"190"}]
     }};
@@ -19,7 +19,7 @@ class App extends Component {
     return (
       <div className='app'>
         <div className='profile'>
-          <img src={BASEURL + "user.png"} alt='' />
+          <img src={BASEURL + "5494444.jpg"} alt='' />
           <div className='info'>
             <legend className='name'>{data.name}</legend>
             <legend className='role'>{data.role}</legend>
@@ -31,12 +31,12 @@ class App extends Component {
         </div>
         <div className='status'>
           {data.status.map((d)=>(
-            <div className='info'>
-               <legend className='value'>{d.value}</legend>
-              <legend>{d.label}</legend>
-             
-            </div>
+            <div className= 'info'>
+              <legend className='value'>{d.value}</legend>
+              <legend className='label'>{d.label.toUpperCase()}</legend>
+              </div>
           ))}
+
         </div>
       </div>
     );
